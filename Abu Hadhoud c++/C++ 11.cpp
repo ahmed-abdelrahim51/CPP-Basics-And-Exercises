@@ -1,0 +1,10 @@
+#include<iostream>
+#include<cmath>
+using namespace std;
+int main()
+{
+	bool Result;
+  Result =((5 > 6 && !(7<=8))&&(8>1 && 4<=3)) || 1;
+  cout << Result << endl;
+	return 0;
+}
